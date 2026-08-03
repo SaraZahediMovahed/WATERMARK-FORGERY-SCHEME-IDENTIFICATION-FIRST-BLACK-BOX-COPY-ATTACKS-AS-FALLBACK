@@ -1,0 +1,16 @@
+numpy>=1.24
+Pillow>=10.0
+scipy>=1.11
+tqdm>=4.66
+requests>=2.31  # needed by submission.py
+torch>=2.1      # needed for [3] Soucek et al.'s preference-model estimator and as the base framework for the RoSteALS match below
+opencv-python>=4.8      # needed only for [4] known-scheme identification/re-embedding
+invisible-watermark>=0.2.0
+onnxruntime>=1.16       # needed by invisible-watermark's rivaGan method
+torchvision>=0.16       # needed only for RoSteALS's resnet50 secret decoder (WM_3 match)
+diffusers>=0.30         # needed only for RoSteALS's VQGAN autoencoder (WM_3 match)
+transformers>=4.40      # needed only by diffusers' checkpoint-conversion utility used for RoSteALS
+pytorch_lightning>=2.0  # needed only to unpickle RoSteALS's released .ckpt (weights_only=False)
+einops>=0.7             # needed by trustmark (installed below with --no-deps, so listed here directly)
+omegaconf>=2.3          # needed by trustmark (installed below with --no-deps, so listed here directly)
+lightning>=2.0          # needed by trustmark (installed below with --no-deps, so listed here directly)
